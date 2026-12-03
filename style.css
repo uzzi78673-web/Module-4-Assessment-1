@@ -74,7 +74,7 @@ h1{
   border-radius: 50%;
   animation: spin-left 15s linear infinite;
   -webkit-animation: spin-left 15s linear infinite;
-  }
+}
 
 #uranus-label{
   bottom: 620px;
@@ -101,10 +101,11 @@ h1{
   border-radius: 50%;
   animation: spin-left 13s linear infinite;
   -webkit-animation: spin-left 13s linear infinite;
-  }
+}
 
 #saturn-label{
   bottom: 527px;
+}
 
 /*=========================== PLEASE REMOVE =======================*/
 
