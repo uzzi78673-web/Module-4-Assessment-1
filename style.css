@@ -80,6 +80,32 @@ h1{
   bottom: 620px;
 }
 
+/*=========================== SATURN =======================*/
+
+#saturn{
+  width: 110px;
+  margin: 85px;
+  z-index: 1000;
+  animation: spin-right 13s linear infinite;
+  -webkit-animation: spin-right 13s linear infinite;
+}
+
+#saturn-orbit{
+  position: absolute;
+  width: 876px;
+  height: 876px;
+  bottom: -348px;
+  left: 50%;
+  margin-left: -438px;
+  border: 1px dotted white;
+  border-radius: 50%;
+  animation: spin-left 13s linear infinite;
+  -webkit-animation: spin-left 13s linear infinite;
+  }
+
+#saturn-label{
+  bottom: 527px;
+
 /*=========================== PLEASE REMOVE =======================*/
 
 #container{
