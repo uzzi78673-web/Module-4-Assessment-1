@@ -31,8 +31,8 @@ h1{
   height: 66px;
   margin: 143px;
   z-index: 1000;
-  animation: spin-right 3s linear infinite;
-  -webkit-animation: spin-right 3s linear infinite;
+  animation: spin-right 8s linear infinite;
+  -webkit-animation: spin-right 8s linear infinite;
 }
 
 #neptune-orbit{
@@ -44,8 +44,8 @@ h1{
   margin-left: -602px;
   border: 1px dotted white;
   border-radius: 50%;
-  animation: spin-left 5s linear infinite;
-  -webkit-animation: spin-left 5s linear infinite;
+  animation: spin-left 14s linear infinite;
+  -webkit-animation: spin-left 14s linear infinite;
   }
 
 #neptune-label{
