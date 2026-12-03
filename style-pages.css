@@ -9,4 +9,25 @@ body{
   background-size: 100%;
   color: #ffffff;
 }
-  
+
+h1{
+    font-weight: 100;
+    font-size: 66px;
+    text-shadow: 0 0 10px #000000;
+    text-transform: uppercase;
+}
+
+p.intro {
+    font-size: 26px;
+    font-weight: 200;
+    text-shadow: 0 0 10px #000000;
+}
+
+content {
+    margin-bottom: 50px;
+    padding: 8px;
+}
+
+#video {
+    width: 100%;
+}
